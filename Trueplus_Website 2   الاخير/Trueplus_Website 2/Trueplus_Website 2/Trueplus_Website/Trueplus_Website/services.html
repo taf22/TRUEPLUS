@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRUE PLUS - Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <img src="images/logo.jpg" alt="TRUE PLUS Logo" class="logo">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="content-card">
+            <h1>Our Services</h1>
+            <p>We provide high-quality services tailored for your needs.</p>
+            
+            <ul class="services-list">
+                <li><i class="fas fa-camera"></i> Photography & Videography</li>
+                <li><i class="fas fa-film"></i> Video Production & Editing</li>
+                <li><i class="fas fa-paint-brush"></i> Graphic Design & Branding</li>
+                
+                <li onclick="toggleSocialImage()" class="clickable-service">
+                    <i class="fas fa-mobile-alt"></i> Social Media Management
+                    
+                    <div id="social-media-img" class="hidden-img-container">
+                        <img src="images/social-media.jpg" alt="Social Media Offer">
+                    </div>
+                </li>
+
+                <li><i class="fas fa-chart-line"></i> Digital Marketing Strategies</li>
+            </ul>
+        </div>
+    </main>
+
+    <script>
+        function toggleSocialImage() {
+            var imgContainer = document.getElementById("social-media-img");
+            if (imgContainer.style.display === "block") {
+                imgContainer.style.display = "none"; // إخفاء إذا كانت ظاهرة
+            } else {
+                imgContainer.style.display = "block"; // إظهار إذا كانت مخفية
+            }
+        }
+    </script>
+
+</body>
+</html>

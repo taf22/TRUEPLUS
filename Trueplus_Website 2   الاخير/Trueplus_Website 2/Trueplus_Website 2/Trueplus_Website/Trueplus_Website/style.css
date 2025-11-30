@@ -1,0 +1,209 @@
+/* --- 1. تعريف الخط --- */
+@font-face {
+  font-family: 'TruePlusFont';
+  src: url('fonts/alfont_com_TheYearofHandi-crafts-SemiBold.otf');
+}
+
+/* --- 2. الخلفية --- */
+body {
+    font-family: 'TruePlusFont', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #4a4a4a; 
+    
+    background: linear-gradient(to bottom, #ffffff, #fff0f5, #ffdee9);
+    background-size: 400% 400%;
+    animation: moveGradient 15s ease infinite;
+    min-height: 100vh;
+}
+
+@keyframes moveGradient {
+    0% { background-position: 0% 0%; }
+    50% { background-position: 0% 100%; }
+    100% { background-position: 0% 0%; }
+}
+
+/* --- 3. الهيدر والكروت --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.6); 
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 192, 203, 0.5); 
+    box-shadow: 0 8px 32px rgba(255, 182, 193, 0.2);
+}
+
+.content-card {
+    text-align: center;
+    padding: 40px;
+    margin: 20px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 192, 203, 0.5);
+    box-shadow: 0 8px 32px rgba(255, 182, 193, 0.2);
+    transition: all 0.4s ease;
+}
+
+/* --- 4. النصوص --- */
+h1 {
+    font-size: 3.5em; 
+    font-weight: bold;
+    margin-bottom: 10px;
+    background: linear-gradient(to right, #8A2BE2, #d63384, #FFA500);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent; 
+}
+
+h2, h3 { color: #d63384; }
+p { font-size: 1.2em; color: #555; font-weight: bold; line-height: 1.6; }
+
+/* --- 5. القائمة --- */
+nav a {
+    color: #4a4a4a; 
+    text-decoration: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border-radius: 30px;
+}
+
+nav a:hover {
+    background-color: #d63384; 
+    color: white; 
+}
+
+/* --- 6. أزرار التواصل --- */
+.contact-icons-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.contact-btn {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    
+    background: rgba(255, 255, 255, 0.5);
+    border: 2px solid white;
+    color: #555;
+    
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.contact-btn:hover { 
+    transform: translateY(-5px); 
+    background: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.contact-btn i { font-size: 1.4em; }
+.contact-btn.phone i { color: #38ef7d; }
+.contact-btn.whatsapp i { color: #25D366; }
+.contact-btn.instagram i { color: #cc2366; }
+
+
+/* --- 7. قائمة الخدمات --- */
+.services-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 30px;
+    text-align: left;
+    display: inline-block;
+    width: 100%;
+    max-width: 600px;
+}
+
+.services-list li {
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    margin-bottom: 15px;
+    padding: 15px 25px;
+    border-radius: 15px;
+    
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #555;
+    
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap; /* للسماح للصورة بالنزول لسطر جديد */
+    
+    transition: all 0.3s ease;
+}
+
+.services-list li:hover {
+    transform: translateX(10px);
+    background: rgba(255, 255, 255, 0.9);
+    border-color: #d63384;
+    color: #d63384;
+}
+
+.services-list i {
+    font-size: 1.2em;
+    color: #d63384;
+}
+
+/* --- 8. الصور والفيديو --- */
+.logo { width: 220px; }
+
+video {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 15px;
+    border: 4px solid white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+@media (max-width: 700px) {
+    header { flex-direction: column; }
+    nav { margin-top: 15px; display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+    h1 { font-size: 2.5em; }
+    .contact-btn { width: 100%; justify-content: center; }
+}
+
+/* --- 9. كود جديد: تفاعل صورة السوشال ميديا --- */
+
+/* يجعل المؤشر يتحول ليد عند المرور على زر السوشال ميديا */
+.clickable-service {
+    cursor: pointer;
+}
+
+/* تنسيق الصورة المخفية */
+.hidden-img-container {
+    display: none; /* مخفية افتراضياً */
+    width: 100%;
+    margin-top: 15px;
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.hidden-img-container img {
+    max-width: 100%;      /* عرض كامل المساحة */
+    width: 300px;         /* أو تحديد عرض معين للصورة */
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border: 2px solid #fff;
+}
+
+/* حركة ظهور ناعمة للصورة */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
